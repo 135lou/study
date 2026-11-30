@@ -22,6 +22,7 @@
  * }
  */
 
+// test
 class ListNode {
   val: number;
   next: ListNode | null;
