@@ -39,8 +39,8 @@
 
 ## 使用方式
 
-仓库没有引入 `package.json`、构建脚本或第三方依赖，所有文件都是独立的 TypeScript 脚本：
+仓库没有引入 `package.json`、构建脚本或第三方依赖，代码文件均为独立的 TypeScript 脚本（另含浏览器演示页面和遍历示意图）：
 
-- 可在任意 TypeScript 运行环境或在线 Playground 中直接运行；
+- 可在本地 TypeScript 运行环境或在线 Playground 中运行、调试；
 - 也可复制到 LeetCode 在线编辑器提交，函数名与题目默认题解函数保持一致；
 - 每个文件顶部的注释即题面说明，阅读代码前可先对照题目与示例。
